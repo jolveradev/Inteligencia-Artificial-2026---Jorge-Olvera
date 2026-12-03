@@ -12,7 +12,7 @@ Se usó `yolov8n.pt`, `epochs=3` y `coco128.yaml` sin cambios. El único cambio 
 
 La imagen propia es una foto de un escritorio con laptop, tomada de Wikimedia Commons (*Anchorage laptop and cola on desk*).
 
-![Entorno con GPU Tesla T4](ejercicio-01-captura-gpu.png)
+![Entorno con GPU Tesla T4](EntornoGPUT4.png)
 
 ---
 
@@ -28,19 +28,19 @@ En las fotos de Ultralytics detecta personas, una corbata y un autobús. En la m
 
 **Zidane**
 
-![Predicción sobre zidane.jpg](ejercicio-01-captura-zidane.jpg)
+![Predicción sobre zidane.jpg](zidane.jpg)
 
 **Bus**
 
-![Predicción sobre bus.jpg](ejercicio-01-captura-bus.jpg)
+![Predicción sobre bus.jpg](bus.jpg)
 
 **Mi foto — celda CLI** (`!yolo predict model=yolov8n.pt source=...`)
 
-![Predicción CLI sobre mi foto](ejercicio-01-captura-mi-foto-cli.jpg)
+![Predicción CLI sobre mi foto](mi_foto_CLI.jpg)
 
 **Mi foto — celda Python** (`model(..., save=True)`)
 
-![Predicción model() sobre mi foto](ejercicio-01-captura-mi-foto-model.jpg)
+![Predicción model() sobre mi foto](mi_foto_model.jpg)
 
 **Carpetas de resultados** (las que imprimió Ultralytics, bajo `/content/runs/detect/`):
 
